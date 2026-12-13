@@ -21,7 +21,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "前往爱发电购买",
+      "url": "https://afdian.com/item/8a22fdc4f07f11f1a55652540083324c",
+      "icon": "link-simple"
+    }
+  ],
   "downloads": {
     "xmrw5": {
       "version": "1.0",
