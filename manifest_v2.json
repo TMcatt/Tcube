@@ -13,7 +13,7 @@
       "media/预览图显示.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/tCUBE.png",
+    "cover": "media/tCUBE1.png",
     "author": [
       {
         "name": "TM_cat",
@@ -44,7 +44,5 @@
       "versionCode": 43
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
