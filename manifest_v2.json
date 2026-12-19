@@ -3,7 +3,7 @@
     "id": "com.tmcat.tcube",
     "restype": "quick_app",
     "name": "Tcube",
-    "description": "Tcube将魔方计时器和魔方公式库融合成了一个软件，作为魔方练习终端。其并非简单地将计时器和公式库通过按钮跳转链接，而是进行了深度的适配，并加入了实用工具\n⭕[本快应用付费，售价2.99]\n❇亮点\nⅠ 应用二合一，不必频繁跳转。可以减少快应用的占用（特别是对于RedMi Watch来说）\nⅡ 公式连接计时器练习，测速\nⅢ 计时器支持特定公式种类的随机练习，强化某一方面公式\nⅣ 实用工具箱，支持XC求解，Cross求解，以及公式记忆检测，PLL判定等功能\nⅤ 先导功能使用\n虚拟商品不支持退款\n\n原来的Ttimer和魔方公式库仍会永久免费提供，以营造良好社区环境",
+    "description": "Tcube将魔方计时器和魔方公式库融合成了一个软件，作为魔方练习终端。其并非简单地将计时器和公式库通过按钮跳转链接，而是进行了深度的适配，并加入了实用工具\n⭕[本快应用付费，售价2.99]\n❇亮点\nⅠ 应用二合一，不必频繁跳转。可以减少快应用的占用（特别是对于RedMi Watch来说）\nⅡ 公式连接计时器练习，测速\nⅢ 计时器支持特定公式种类的随机练习，强化某一方面公式\nⅣ 实用工具箱，支持XC求解，Cross求解，以及公式记忆检测，PLL判定等功能\nⅤ 先导功能使用\n虚拟商品不支持退款\n验证时请确保手表连接到astrobox的网桥中\n\n原来的Ttimer和魔方公式库仍会永久免费提供，以营造良好社区环境",
     "preview": [
       "media/公式库融合.png",
       "media/计时器.png",
@@ -45,10 +45,25 @@
       "versionCode": 42
     },
     "xmb10p": {
-      "version": "1.0",
-      "file_name": "downloads/com.tmcat.tcube.release.1.0-xmb10p.rpk",
-      "versionCode": 43
+      "version": "1.0.1",
+      "file_name": "downloads/com.tmcat.tcube.release.1.0.1.rpk",
+      "versionCode": 44,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "增加了网桥验证。"
+        }
+      ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "SimpleFetch"
+        }
+      ]
+    }
+  }
 }
